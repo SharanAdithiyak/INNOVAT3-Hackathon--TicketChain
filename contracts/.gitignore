@@ -1,0 +1,19 @@
+# ── Secrets ───────────────────────────────────────────
+.env
+.env.local
+
+# ── Hardhat build artifacts ───────────────────────────
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# ── Node ──────────────────────────────────────────────
+node_modules/
+
+# ── Coverage ──────────────────────────────────────────
+coverage/
+coverage.json
+
+# ── Temp / debug ──────────────────────────────────────
+*.txt
